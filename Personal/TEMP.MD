@@ -7,3 +7,7 @@ codex "C:\Users\Administrator\Documents\Ganesh Notes\Docs\Personal\output.md" "C
 
 
 codex "C:\Users\Administrator\Documents\Ganesh Notes\Docs\Personal\output.md" "C:\Users\Administrator\Documents\Ganesh Notes\Docs\Personal\Own Writting\5 People Simulation"
+
+
+codex "C:\Users\Administrator\Documents\Ganesh Notes\Docs\Personal\output.md" "C:\Users\Administrator\Documents\Ganesh Notes\Docs\Personal\Idle Projects\LogIn Module"
+
