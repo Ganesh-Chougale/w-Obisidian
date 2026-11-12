@@ -1,4 +1,4 @@
-Part 1: Setup – Jibreel Se Pehli Guftagu
+## Part 1: Aminah ka Sapna
 ```
 Makkah ke ek chhote se ghar mein, chandni raat ka andhera faila hua tha.
 
