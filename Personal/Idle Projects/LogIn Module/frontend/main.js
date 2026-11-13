@@ -1,11 +1,14 @@
+import { generateUID } from './sub_scripts/uid.js';
+import { testBackend } from './sub_scripts/backend_connection_test.js';
+import { testArrayData } from './sub_scripts/testings/testArray.js'
+import { testObjData } from './sub_scripts/testings/testObject.js'
+
+
+// Backend Connection Test
+testBackend();
+
 // Login 
 const BTN_LOGIN = document.getElementById('btnLogin');
-
-
-
-// Resgiter
-const BTN_REGISTER = document.getElementById('btnRegister');
-
 
 BTN_LOGIN.addEventListener('click', (e)=>{
     e.preventDefault();
@@ -22,8 +25,13 @@ BTN_LOGIN.addEventListener('click', (e)=>{
     testObjData(loginObj)
 })
 
+
+// Resgiter
+const BTN_REGISTER = document.getElementById('btnRegister');
+
 BTN_REGISTER.addEventListener('click', (e)=>{
     e.preventDefault();
+
     const FULL_NAME = document.getElementById('registerFullName').value;
     const PHONE_NO = document.getElementById('registerPhone').value;
     const CITY = document.getElementById('registerCity').value;
@@ -48,21 +56,9 @@ BTN_REGISTER.addEventListener('click', (e)=>{
         registerEmail: REGISTER_EMAIL,
         registerPassword: REGISTER_PASSWORD
     }
-
+    debugger;
+    const newId = generateUID();
+    alert(newId);
     testObjData(registerObj)
 
 })
-
-// testing purpose
-function testObjData(dataObject) {
-    console.log("-".repeat(200));
-    console.log("Object:", dataObject);
-    alert(JSON.stringify(dataObject, null, 2));
-    console.log("-".repeat(200));
-}
-function testArrayData(dataArray) {
-    console.log("-".repeat(200));
-    console.log("Array:", dataArray);
-    alert(JSON.stringify(dataArray, null, 2));
-    console.log("-".repeat(200));
-}

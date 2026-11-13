@@ -15,12 +15,13 @@ In PostgreSQL `psql`:
 ```sql
 CREATE TABLE users
 (
-    user_id BIGSERIAL PRIMARY KEY,
-    full_name VARCHAR(100) NOT NULL,
-    email VARCHAR(255) NOT NULL UNIQUE,
-    password_hash VARCHAR(255) NOT NULL,
-    is_active BOOLEAN NOT NULL DEFAULT TRUE,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    USER_ID BIGSERIAL PRIMARY KEY,
+    FULL_NAME VARCHAR(100) NOT NULL,
+    EMAIL VARCHAR(255) NOT NULL UNIQUE,
+    PASSWORD_HASH VARCHAR(255) NOT NULL,
+    IS_ACTIVE BOOLEAN NOT NULL DEFAULT TRUE,
+    CREATED_DATE_TIME TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+	CHANGE_DATE_TIME TIMESTAMP DEFAULT CURRENT_TIMESTAMP	
 );
 ```
 
@@ -28,16 +29,16 @@ CREATE TABLE users
 ```sql
 CREATE TABLE user_profiles
 (
-    profile_id BIGSERIAL PRIMARY KEY,
-    user_id BIGINT NOT NULL UNIQUE,
-    phone_number VARCHAR(15),
-    city VARCHAR(100),
-    country VARCHAR(100),
-    date_of_birth DATE,
+    PROFILE_ID BIGSERIAL PRIMARY KEY,
+    USER_ID BIGINT NOT NULL UNIQUE,
+    PHONE_NUMBER VARCHAR(15),
+    CITY VARCHAR(100),
+    COUNTRY VARCHAR(100),
+    DATE_OF_BIRTH DATE,
 
     CONSTRAINT fk_user_profiles_users
-        FOREIGN KEY (user_id)
-        REFERENCES users(user_id)
+        FOREIGN KEY (USER_ID)
+        REFERENCES users(USER_ID)
         ON DELETE CASCADE
 );
 ```
@@ -59,16 +60,16 @@ CREATE TABLE user_profiles
 PRACTICE_GANESH
 │
 ├── users
-│   ├── user_id (PK)
-│   ├── full_name
-│   ├── email
-│   ├── password_hash
+│   ├── USER_ID (PK)
+│   ├── FULL_NAME
+│   ├── EMAIL
+│   ├── PASSWORD_HASH
 │   ├── is_active
 │   └── created_at
 │
 └── user_profiles
     ├── profile_id (PK)
-    ├── user_id (FK, UNIQUE)
+    ├── USER_ID (FK, UNIQUE)
     ├── phone_number
     ├── city
     ├── country
