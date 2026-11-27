@@ -7,8 +7,9 @@
 ## B. Work Section
 ```yml
 Menu Path   : 
+                - Procurement => Purchase Order => Rental Po Order
 Menu Ids    : 
-Ticket      : 
+Ticket      : 2627-000202
 Description : 
 ```  
 ## C. Database
@@ -22,7 +23,8 @@ SPs        :
 ```
 #### New column in old tables 
 ```yml
-
+1. ERP_MASTERS..VW_TRN_PO_H = EMP_CODE1
+2. HARIOM_MASTERS..VW_TRN_PO_H (Changed)
 ```
 ## D. Programming
 `WFC` - 
@@ -31,6 +33,7 @@ D to D      :
 BO          : 
 Controller  : 
 View        : 
+                - RentalPo (5) = [Create, Approve, Edit, Delete, Details]
 ```  
 ## E. Git
 ```yml

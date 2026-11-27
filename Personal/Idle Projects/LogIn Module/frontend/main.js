@@ -1,11 +1,12 @@
 import { generateUID } from './sub_scripts/uid.js';
-import { testBackend } from './sub_scripts/backend_connection_test.js';
+import { testBackend, testDatabase } from './sub_scripts/backend_connection_test.js';
 import { testArrayData } from './sub_scripts/testings/testArray.js'
 import { testObjData } from './sub_scripts/testings/testObject.js'
 
 
 // Backend Connection Test
 testBackend();
+testDatabase();
 
 // Login 
 const BTN_LOGIN = document.getElementById('btnLogin');

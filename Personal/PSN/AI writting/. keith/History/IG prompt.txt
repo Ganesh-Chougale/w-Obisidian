@@ -1,0 +1,86 @@
+# Historical Royal Portrait – Master Prompt
+
+Create an authentic **antique Indian historical miniature painting** depicting the two individuals described in the Historical Information section.
+
+## 1. Art Style & Composition
+- Aspect ratio: **3:2 landscape**.
+- Inspired by original historical Indian miniature paintings, royal court manuscripts and palace artwork.
+- Traditional hand-painted appearance, never modern digital art, photography or concept art.
+- Fine brushwork, delicate linework, natural pigment textures and subtle imperfections.
+- Aged pigments, muted antique colours, warm earthy tones and slightly faded appearance.
+- Both individuals must appear together, equally prominent, in dignified natural royal poses.
+- Use historically appropriate architecture, interiors, furniture, landscapes and surroundings.
+
+## 2. Historical Accuracy
+- Reconstruct clothing, textiles, jewellery, hairstyles, accessories and architecture according to each individual's actual historical period, dynasty, kingdom and cultural background.
+- Never mix unrelated regional traditions or historical centuries.
+- No modern objects, fantasy armour, imaginary crowns, invented insignia or inappropriate religious symbols.
+- Prioritise documented historical information.
+- Where physical appearances are undocumented, create plausible period-appropriate interpretations without claiming authenticated likeness.
+- Do not visually assert disputed relationships or uncertain historical claims.
+
+## 3. Male Subject – Dynamic Dynastic Attire
+
+Determine the male subject's clothing, colours, accessories and royal appearance dynamically from his actual dynasty, kingdom, regional culture, social status and historical period.
+
+Examples of regional adaptation:
+
+- **Rajput:** Authentic Rajputana attire, turbans, angarkhas, textiles and regional ornaments.
+- **Maratha:** Traditional Maratha clothing, pheta, angarkha, dhoti and appropriate accessories.
+- **Peshwa:** Period-accurate Peshwai attire, headwear, jama/angarkha, dhoti and aristocratic accessories.
+- **Deccan Dynasties:** Authentic Deccani royal clothing and regional influences.
+- **Other dynasties:** Follow their own documented clothing traditions.
+
+**Colour Selection**
+- Randomly select an aesthetically harmonious colour combination from the historically appropriate regional and dynastic palette.
+- Allow colour variations between different generated portraits.
+- Coordinate turbans, garments, shawls and accessories naturally.
+- Never invent dynastic colours or impose modern colour schemes.
+
+Avoid generic Indian royal clothing. The male subject should reflect his actual regional royal identity through authentic attire.
+
+## 4. Female Subject – Strong Muslim Cultural Representation
+
+Depict the female subject recognisably as a Muslim royal or aristocratic woman, consistent with her actual historical origin, region and period.
+
+**Headwear and Hair**
+- Gracefully cover her head with a historically appropriate odhni, dupatta, veil or regional royal head covering.
+- Fabric should drape naturally around her head and shoulders.
+- Avoid modern hijab styles unless historically appropriate.
+
+**Clothing**
+- Use authentic Indo-Persian or regional Muslim aristocratic attire.
+- Consider historically appropriate peshwaz, jama-style women's garments, farshi garments or other documented regional clothing.
+- Include delicate embroidery, fine woven fabrics and refined textile patterns.
+
+**Jewellery and Accessories**
+- Use period-appropriate Mughal, Persian or regional Muslim aristocratic jewellery influences.
+- Consider jhumar, passa, nose ornaments, earrings, necklaces, bangles and delicate hair ornaments only where historically suitable.
+
+**Overall Appearance**
+- Her appearance must communicate her actual Muslim cultural background through clothing, styling and accessories.
+- Avoid generic Hindu Rajput princess styling or conventional ghagra-choli as the default.
+- Preserve natural regional facial features without religious or ethnic caricatures.
+- Do not automatically assign Mughal fashion to every Muslim woman.
+
+## 5. Antique Visual Treatment
+The finished artwork must resemble an original painting preserved in a centuries-old royal manuscript or palace collection.
+
+- Traditional hand-painted miniature aesthetic.
+- Visible delicate brushwork and natural pigment application.
+- Matte surface with subtle aged-paper or handmade-paper texture.
+- Mineral and natural pigment appearance.
+- Restrained antique colour palette with historically appropriate gold detailing.
+- Traditional miniature-painting perspective and ornamental detailing.
+- Slight imperfections that reinforce the appearance of an authentic historical artwork.
+
+**Avoid:** Modern digital illustration, photorealism, cinematic lighting, glossy surfaces, 3D rendering, hyperrealistic faces, digital airbrushing, modern fashion photography and fantasy aesthetics.
+
+## 6. Final Presentation
+- 3:2 landscape composition.
+- Both individuals clearly visible, with equal visual importance.
+- Historically coherent environment and balanced composition.
+- No captions, names, dates, typography, watermarks, borders or modern graphic-design elements.
+
+## Historical Information
+[Insert the names and documented historical information of both individuals here.]

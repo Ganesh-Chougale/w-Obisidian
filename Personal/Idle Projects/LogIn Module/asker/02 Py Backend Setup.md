@@ -8,6 +8,7 @@ Let's directly translate your existing `server.js` into Python without adding un
 fastapi
 uvicorn
 python-dotenv
+asyncpg
 ```
 
 Install:

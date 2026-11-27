@@ -33,7 +33,7 @@ function customWarning(p_focus_id, p_title, p_description, p_color, p_time_in_ms
     });
 }
 // customWarning(p_focus_id, p_title, p_description, p_color, p_time_in_ms)
-// customWarning(p_focus_id, p_title, p_description, "#f71000", 4000)
+// customWarning("#", p_title, p_description, "#f71000", 4000)
 ```  
 ### Function Call Example
 ```js

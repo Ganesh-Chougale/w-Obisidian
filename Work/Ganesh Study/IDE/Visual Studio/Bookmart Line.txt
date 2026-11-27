@@ -1,2 +1,3 @@
-(CTRL + K) + (CTRL + K) = Bookmark the current line  
-(CTRL + K) + (CTRL + W) = View all the bookmarks  
+CTRL + K + K = Bookmark the current line  
+CTRL + K + W = View all the bookmarks  
+Ctrl + Alt + B = View all the Breakpoints  
