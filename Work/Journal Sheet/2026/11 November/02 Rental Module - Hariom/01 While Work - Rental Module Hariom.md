@@ -7,7 +7,8 @@
 ## B. Work Section
 ```yml
 Menu Path   : 
-                - Procurement => Purchase Order => Rental Po Order
+                - Sales => Orders => Service Order => Rental Button (New Middle page) 
+                - Procurement => Purchase Order => Rental Po Order => New Button (Hari Om Middle page)
 Menu Ids    : 
 Ticket      : 2627-000202
 Description : 
@@ -31,9 +32,12 @@ SPs        :
 ```yml
 D to D      : 
 BO          : 
-Controller  : 
+Controller  : ServiceOrderController, RentalPoController
 View        : 
-                - RentalPo (5) = [Create, Approve, Edit, Delete, Details]
+                - ServiceOrder (Creates = 5)    : [Index,  Approve, Edit, Delete, Details]
+                - ServiceOrder (Changes = 3)    : [ServiceRentalOrderList, CreateHoRentalServiceOrder, CreateRentalSo]
+                - RentalPo (Creates = 5)        : [Create, Approve, Edit, Delete, Details]
+                - RentalPo (Changes = 2)        : [RentalOrderList, CreateHoRentalPo]
 ```  
 ## E. Git
 ```yml
