@@ -26,6 +26,8 @@ SPs        :
 ```yml
 1. ERP_MASTERS..VW_TRN_PO_H = EMP_CODE1
 2. HARIOM_MASTERS..VW_TRN_PO_H (Changed)
+3. HO_ENT_ERP_LIVE => MST_CUST_SUPP_ITEM = BARCODE_DATA	nvarchar(100)	Checked
+4. 
 ```
 ## D. Programming
 `WFC` - 

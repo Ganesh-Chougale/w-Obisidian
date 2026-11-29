@@ -25,6 +25,7 @@ Final Output will be
 
 ## Seperate Selection
 ```sql
+-- Check Transaction DB & Master DB Matches
 DECLARE @TrnNo BIGINT = ''
 
 SELECT
@@ -55,6 +56,7 @@ WHERE
 ```   
 ## Solo Selection
 ```sql
+-- Check Transaction DB & Master DB Matches
 DECLARE @TrnNo BIGINT = '';
 
 SELECT
