@@ -32,21 +32,21 @@ Lambi der tak yeh chalta raha. Aaminah ka chehra bilkul geela, chipchipa ho gaya
 
 Isa ne usko utara. Ab uske hath seedha stambh beam par upar bandh diye. Aaminah ko pairon ke panje par khada hona pad raha tha. Isa ne usko beam se chipka diya – seena, pet, sab rough lakdi se ragad khane lage.
 
-Usne ek taang upar uthayi aur peeche se apna lund uski choot mein dhakel diya. chhote, sakht, ghisne, ragadne wale dhakke. Har dhakke ke saath Aaminah ki choochiyan aur clit rough lakdi se ragad khati thin. Lakdi ki rai aur kasawat uske nipplen aur clit ko cheer rahi thi.
+Usne ek taang upar uthayi aur peeche se apna lund uski choot mein dhakel diya. chhote, sakht, ghisne, ragadne wale dhakke. Har dhakke ke saath Aaminah ki choochiyan aur choot rough lakdi se ragad khati thin. Lakdi ki rai aur kasawat uske nipplen aur choot ko cheer rahi thi.
 
 “Khadi reh… pair mat hila…” Isa bola.
 
-Woh peeche se dhakka marta. Aaminah ki saans phool rahi thi. Uski taangein kaanp rahi thin. Pet beam se chipka hua. Har movement mein clit aur nipplen lakdi se ghis rahe the. Ras uski raanon se beh kar zameen par gir raha tha. Woh siskari bharte hue boli, “Ahhh… lakdi… ragad… aur… andar…”
+Woh peeche se dhakka marta. Aaminah ki saans phool rahi thi. Uski taangein kaanp rahi thin. Pet beam se chipka hua. Har movement mein choot aur nipplen lakdi se ghis rahe the. Ras uski raanon se beh kar zameen par gir raha tha. Woh siskari bharte hue boli, “Ahhh… lakdi… ragad… aur… andar…”
 
 Isa ne uski upar uthi taang aur zor se pakdi aur dhakke tez kar diye. oopar se dabav, khade hone ki takleef, lakdi ki ghisai – bilkul alag ehsaas tha. Aaminah ki choot ab laal aur phooli hui thi.
 
-Isa ne usko phir se padi hui lakdi par bithaya. Taangein dono taraf latak rahi thin. Hath seedha stambh ke peeche bandh diye. Mota lakdi ka beam seedha uski khuli choot aur clit par daba hua tha. Uska poora wazan usi beam par tha.
+Isa ne usko phir se padi hui lakdi par bithaya. Taangein dono taraf latak rahi thin. Hath seedha stambh ke peeche bandh diye. Mota lakdi ka beam seedha uski khuli choot aur choot par daba hua tha. Uska poora wazan usi beam par tha.
 
-Isa saamne khada hua aur apna lund uski choot mein dhakel diya. Ab har dhakke ke saath Aaminah ki clit beam se zor se ragad khati. Woh majboor thi – ek saath lund aur lakdi dono ko sahne ke liye.
+Isa saamne khada hua aur apna lund uski choot mein dhakel diya. Ab har dhakke ke saath Aaminah ki choot beam se zor se ragad khati. Woh majboor thi – ek saath lund aur lakdi dono ko sahne ke liye.
 
 “Ab le… dono… cross aur mera lund…” Isa ne kaha.
 
-Woh dhakke marta. Aaminah ka poora jism beam par hilta. Clit lagatar dabaav mein thi. Har dhakka  ke saath uski choot aur clit dono cheer rahe the. Ras beam par fail gaya tha. Uski choochiyan uchhal rahi thin. Woh rote-rote, siskari bharte hue hil rahi thi.
+Woh dhakke marta. Aaminah ka poora jism beam par hilta. choot lagatar dabaav mein thi. Har dhakka  ke saath uski choot aur choot dono cheer rahe the. Ras beam par fail gaya tha. Uski choochiyan uchhal rahi thin. Woh rote-rote, siskari bharte hue hil rahi thi.
 
 Isa ki saans tez ho gayi. Usne aakhri gehre dhakke maare aur apna garam, gadha beej uske andar daal diya. Itna tha ki pet phool gaya. zyada maal uski choot se nikal kar beam par behne laga – teesra beej, pehle do ke saath mil kar.
 
