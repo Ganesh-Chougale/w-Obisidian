@@ -6,7 +6,7 @@ Tabhi uska sapna phir se shuru ho gaya.
 
 Ek bahut bada, noorani aur purana aadmi uske saamne khada tha. Uska jism laal-mitti jaisa bhura tha, na kaala na gora. Uske baal kaale aur ghane the. Woh kafi lamba tha – lagbhag 8 feet ki unchai. Uski aankhon mein purani duniya ki gehrai thi. Woh Adam tha – sabi insaanon ke baap.
 
-Aaminah dar aur shahwa se kaanp rahi thi. Adam uske paas aaya, uski chhoti si gori jism ko apni badi-badi aankhon se niharta hua.
+Aaminah dar aur shahwa se kaanp rahi thi. Adam uske paas aaya, u##ski chhoti si gori jism ko apni badi-badi aankhon se niharta hua.
 
 “Merii beti… Aaminah…” uski awaaz gehri aur bhaari thi. “Main tera asli baap hoon… aur aaj teri choot mein apna noorani beej daalne aaya hoon.”
 
@@ -49,7 +49,7 @@ Aaminah ki aankhon se aansu beh rahe the lekin uski choot khud hi aur khul rahi 
 
 “Abba… daal do… apna noorani beej… meri kok mein… poora…” Aaminah bilkul toot chuki thi.
 
-Adam ne aur tez dhakke maarne shuru kiye. Uski andakosh Aaminah ki gaand par zor-zor se takra rahi thi. Aakhir mein usne ek gehri, bhaari dhakka maara aur apna garam, gadha, bahut zyada maal Aaminah ke sabse gehre hisse mein daal diya. Itna zyada tha ki Aaminah ki pet thodi si phool gayi. Extra maal uski choot se bahar nikal kar uski gaand aur raano par behne laga – gadha, chipchipa, garam.
+Adam ne aur tez dhakke maarne shuru kiye. Uski andakosh Aaminah ki gaand par zor-zor se takra rahi thi. Aakhir mein usne ek gehri, bhaari dhakka maara aur apna garam, gadha, bahut zyada maal Aaminah ke sabse gehre hisse mein daal diya. Itna zyada tha ki Aaminah ki pet thodi si phool gayi. zyada maal uski choot se bahar nikal kar uski gaand aur raano par behne laga – gadha, chipchipa, garam.
 
 Adam kuch der andar hi pada raha. Phir dheere se nikalta gaya. Jab lund baahar aaya to Aaminah ki choot ka muh khula ka khula reh gaya. Usme se Adam ka safed maal dheere dheere nikal raha tha.
 

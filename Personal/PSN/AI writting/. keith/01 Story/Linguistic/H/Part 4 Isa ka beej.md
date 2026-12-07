@@ -18,37 +18,37 @@ Aaminah ki saans tez ho gayi. Uski choot pehle se hi geeli thi. Woh kaampi, leki
 
 Isa ne usko uthaya aur cross ke paas le gaya.
 
-Usne Aaminah ki dono taangein cross ke horizontal beam par faila diya. Takhne upar ki taraf bandh diye. Sir neeche latak raha tha, zameen ki taraf. Gravity se uski choochiyan chehre ki taraf latak rahi thin. Sharmgah bilkul khuli, upar ki taraf.
+Usne Aaminah ki dono taangein cross ke padi hui lakdi par faila diya. Takhne upar ki taraf bandh diye. Sir neeche latak raha tha, zameen ki taraf. neeche khinchav se uski choochiyan chehre ki taraf latak rahi thin. Sharmgah bilkul khuli, upar ki taraf.
 
-Isa ne uski choot ke muhane par apna lund ragda. Phir ek hi dhakke mein andar dhakel diya. Aaminah ki awaaz nikal gayi. Uske muh se paani nikalne laga aur gravity ki wajah se woh paani uske hi chehre, aankhon aur choochiyon par behne laga. Neeche se uski choot ka ras bhi chehre ki taraf gir raha tha – Adam aur Musa ka bacha hua maal bhi saath mein.
+Isa ne uski choot ke muhane par apna lund ragda. Phir ek hi dhakke mein andar dhakel diya. Aaminah ki awaaz nikal gayi. Uske muh se paani nikalne laga aur neeche khinchav ki wajah se woh paani uske hi chehre, aankhon aur choochiyon par behne laga. Neeche se uski choot ka ras bhi chehre ki taraf gir raha tha – Adam aur Musa ka bacha hua maal bhi saath mein.
 
 Isa ne ek haath se uska muh khola aur apna lund uske gale tak dhakel diya. Ab woh ek saath uski choot aur gale dono ko maar raha tha. Cross fixed tha. Aaminah ki taangein upar bandhi thin, sir neeche. Har dhakke ke saath uska jism hilta, choochiyan chehre se ragad khati thin, aur ras, thook, maal sab uske chehre par beh raha tha.
 
 “Le… teesra beej… is tarah…” Isa ki awaaz gehri thi.
 
-Woh zor-zor se dhakke marta. Kabhi choot mein gehra, kabhi gale mein. Aaminah ki aankhon se paani beh raha tha, lekin uski choot aur geeli ho rahi thi. Har baar jab lund choot se nikalta to gadha ras uske chehre par girta. Facial abuse tez tha – thook, lund ke dhakke, gaalon par thappad, muh mein gehrai tak.
+Woh zor-zor se dhakke marta. Kabhi choot mein gehra, kabhi gale mein. Aaminah ki aankhon se paani beh raha tha, lekin uski choot aur geeli ho rahi thi. Har baar jab lund choot se nikalta to gadha ras uske chehre par girta. thook, lund ke dhakke, gaalon par thappad, muh mein gehrai tak.
 
 Lambi der tak yeh chalta raha. Aaminah ka chehra bilkul geela, chipchipa ho gaya tha. choot se jhaag ban kar neeche beh raha tha.
 
-Isa ne usko utara. Ab uske hath vertical beam par upar bandh diye. Aaminah ko pairon ke panje par khada hona pad raha tha. Isa ne usko beam se chipka diya – seena, pet, sab rough lakdi se ragad khane lage.
+Isa ne usko utara. Ab uske hath seedha stambh beam par upar bandh diye. Aaminah ko pairon ke panje par khada hona pad raha tha. Isa ne usko beam se chipka diya – seena, pet, sab rough lakdi se ragad khane lage.
 
-Usne ek taang upar uthayi aur peeche se apna lund uski choot mein dhakel diya. Short, hard, grinding dhakke. Har dhakke ke saath Aaminah ki choochiyan aur clit rough lakdi se ragad khati thin. Lakdi ki rai aur kasawat uske nipplen aur clit ko cheer rahi thi.
+Usne ek taang upar uthayi aur peeche se apna lund uski choot mein dhakel diya. chhote, sakht, ghisne, ragadne wale dhakke. Har dhakke ke saath Aaminah ki choochiyan aur clit rough lakdi se ragad khati thin. Lakdi ki rai aur kasawat uske nipplen aur clit ko cheer rahi thi.
 
 “Khadi reh… pair mat hila…” Isa bola.
 
-Woh peeche se grinding thrust marta. Aaminah ki saans phool rahi thi. Uski taangein kaanp rahi thin. Pet beam se chipka hua. Har movement mein clit aur nipplen lakdi se ghis rahe the. Ras uski raanon se beh kar zameen par gir raha tha. Woh siskari bharte hue boli, “Ahhh… lakdi… ragad… aur… andar…”
+Woh peeche se dhakka marta. Aaminah ki saans phool rahi thi. Uski taangein kaanp rahi thin. Pet beam se chipka hua. Har movement mein clit aur nipplen lakdi se ghis rahe the. Ras uski raanon se beh kar zameen par gir raha tha. Woh siskari bharte hue boli, “Ahhh… lakdi… ragad… aur… andar…”
 
-Isa ne uski upar uthi taang aur zor se pakdi aur dhakke tez kar diye. Vertical pressure, standing strain, lakdi ki friction – bilkul alag ehsaas tha. Aaminah ki choot ab laal aur phooli hui thi.
+Isa ne uski upar uthi taang aur zor se pakdi aur dhakke tez kar diye. oopar se dabav, khade hone ki takleef, lakdi ki ghisai – bilkul alag ehsaas tha. Aaminah ki choot ab laal aur phooli hui thi.
 
-Isa ne usko phir se horizontal beam par bithaya. Taangein dono taraf latak rahi thin. Hath vertical post ke peeche bandh diye. Mota lakdi ka beam seedha uski khuli choot aur clit par daba hua tha. Uska poora wazan usi beam par tha.
+Isa ne usko phir se padi hui lakdi par bithaya. Taangein dono taraf latak rahi thin. Hath seedha stambh ke peeche bandh diye. Mota lakdi ka beam seedha uski khuli choot aur clit par daba hua tha. Uska poora wazan usi beam par tha.
 
 Isa saamne khada hua aur apna lund uski choot mein dhakel diya. Ab har dhakke ke saath Aaminah ki clit beam se zor se ragad khati. Woh majboor thi – ek saath lund aur lakdi dono ko sahne ke liye.
 
 “Ab le… dono… cross aur mera lund…” Isa ne kaha.
 
-Woh dhakke marta. Aaminah ka poora jism beam par hilta. Clit continuous pressure mein thi. Har thrust ke saath uski choot aur clit dono cheer rahe the. Ras beam par fail gaya tha. Uski choochiyan uchhal rahi thin. Woh rote-rote, siskari bharte hue hil rahi thi.
+Woh dhakke marta. Aaminah ka poora jism beam par hilta. Clit lagatar dabaav mein thi. Har dhakka  ke saath uski choot aur clit dono cheer rahe the. Ras beam par fail gaya tha. Uski choochiyan uchhal rahi thin. Woh rote-rote, siskari bharte hue hil rahi thi.
 
-Isa ki saans tez ho gayi. Usne aakhri gehre dhakke maare aur apna garam, gadha beej uske andar daal diya. Itna tha ki pet phool gaya. Extra maal uski choot se nikal kar beam par behne laga – teesra beej, pehle do ke saath mil kar.
+Isa ki saans tez ho gayi. Usne aakhri gehre dhakke maare aur apna garam, gadha beej uske andar daal diya. Itna tha ki pet phool gaya. zyada maal uski choot se nikal kar beam par behne laga – teesra beej, pehle do ke saath mil kar.
 
 Isa kuch der andar raha. Phir nikalta gaya. Aaminah ki sharmgah bilkul khuli, faili, maal se bhari hui thi. Beam par chipchipa ras faila tha.
 

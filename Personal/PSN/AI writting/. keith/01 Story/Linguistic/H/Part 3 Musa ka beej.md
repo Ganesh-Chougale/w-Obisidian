@@ -50,7 +50,7 @@ Musa ne usko phir se uthaya aur apne lund par ulta bithaya – munh usse door, g
 
 “Ab hil, beti. Apni gaand hila. Main dekhunga.”
 
-Aaminah ne apni gaand upar-neeche hilani shuru ki. Musa uski gaand ko dekhte hue, kamar ko zor se pakde hue usko control kar raha tha. Kabhi-kabhi woh uski gaand par thappad marta – dheere, lekin sakht. “Aur tez, bitiya… apne baap ka beej nikalwa.”
+Aaminah ne apni gaand upar-neeche hilani shuru ki. Musa uski gaand ko dekhte hue, kamar ko zor se pakde hue usko niyantran kar raha tha. Kabhi-kabhi woh uski gaand par thappad marta – dheere, lekin sakht. “Aur tez, bitiya… apne baap ka beej nikalwa.”
 
 Aaminah ki choot ab bilkul khuli hui, laal, aur jhaag se bhari thi. Har baar jab woh neeche baithti to lund itna gehra jata ki uski saans ruk jati. Ras Musa ke pet aur janghon par beh raha tha. Uski gaand faili hui, daraar geeli, aur har hilne ke saath thap-thap ki awaaz.
 
@@ -60,7 +60,7 @@ Aakhri gehre dhakke ke saath Musa akar gaya. Usne apna garam, gadha, bahut zyada
 
 Musa kuch der andar hi pada raha. Phir dheere se usko uthaya. Jab lund baahar aaya to Aaminah ki sharmgah ka muh bilkul khula, faila hua reh gaya. Usme se do nabiyon ka milaa-julaa safed maal taaron ki tarah nikal raha tha.
 
-Musa Aminah muh par, choochiyon par aur seedha uski khuli choot par thooka maano sabab de raha ho.
+Musa Aminah ke muh par, choochiyon par aur seedha uski khuli choot par thooka maano sabab de raha ho.
 
 “Kaam pura hua, beti. Do beej teri kok mein hain. Ab Isa ka intezaar kar.”
 

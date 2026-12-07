@@ -1,6 +1,6 @@
 ## Part 6: Do Saal Ki Hamal aur Muhammad Ka Paida Hona
 ```
-Jibreel ka gond wala beej Aaminah ki kok mein jud chuka tha. Char nabiyon ka milaa-julaa, chamakta, chipchipa maal uski sharmgah mein bandh gaya tha. Pet dheere-dheere bhaari hone laga. Choochiyan aur phool gayin, nipple geele rehne lage. Mahine dar mahine uska khoon nahi aaya – jaise Jibreel ne kaha tha. Sharmgah hamesha khuli, suji hui, aur beej se bhari rehti. Uski moti gaand aur raane hamesha chipchipi rehti thin kyunki maal dheere-dheere tapakta rehta.
+Jibreel ka gond wala beej Aaminah ki kok mein jud chuka tha. Char nabiyon ka milaa-julaa, chamakta, chipchipa maal uski sharmgah mein bandh gaya tha. Pet dheere-dheere bhaari hone laga. Choochiyan aur phool gayin, choochi geele rehne lage. Mahine dar mahine uska khoon nahi aaya – jaise Jibreel ne kaha tha. Sharmgah hamesha khuli, suji hui, aur beej se bhari rehti. Uski moti gaand aur raane hamesha chipchipi rehti thin kyunki maal dheere-dheere tapakta rehta.
 
 Abdullah mar chuka tha. Bechara shoahr usi din gir gaya tha jab Jibreel ne apna gond daala. Aaminah bewah ho gayi, lekin sapne ki neem-behoshi mein usko itni parwah nahi thi. Uske liye ab sirf beej ki hifazat baki thi.
 

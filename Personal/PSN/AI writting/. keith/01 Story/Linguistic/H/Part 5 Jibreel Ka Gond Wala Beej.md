@@ -2,7 +2,7 @@
 ```
 Teen nabiyon ke beej Aaminah ki sharmgah mein sama chuke the. Adam ka mitti jaisa gadha maal, Musa ka sakht aur bhaari beej, aur Isa ka thanda-sa noorani ras – teeno mil kar uski kok mein ek chipchipi, garam lehai ban chuke the. Uski choot ab kabhi band nahi hoti thi. Raaton ko bhi uske raanon ke darmiyan se dheere-dheere safed taar nikalte rehte. Makkhiyan uske aas-paas bhinbhinati, lekin Aaminah ne haath nahi lagaya. Jibreel ne mana kiya tha.
 
-Abdullah phir se bahar tha. Aaminah apne bistar par leti rahi. Pet mein bhaari ehsaas. Choochiyan aur bhari, nipple sakht. Sharmgah ki pankhudiyan suji hui, geeli, aur beech mein se teen nabiyon ka milaa-julaa maal kabhi-kabhi tapak jata.
+Abdullah phir se bahar tha. Aaminah apne bistar par leti rahi. Pet mein bhaari ehsaas. Choochiyan aur bhari, choochi sakht. Sharmgah ki pankhudiyan suji hui, geeli, aur beech mein se teen nabiyon ka milaa-julaa maal kabhi-kabhi tapak jata.
 
 Usne aankhein band ki. Neend ne usko phir se apni geehri aghosh mein le liya.
 
@@ -22,7 +22,7 @@ Usne Aaminah ko uthaya aur bistar par litaya. Taangein khol di. Phir apna lund u
 
 Ek hi gehre dhakke mein Jibreel poora andar ghus gaya. Aaminah ki awaaz nikal gayi. Uski choot ki deewarein pehle se faili hui thin, lekin Jibreel ka lund un teeno beej ko aur andar dhakel raha tha. “Chhap… thap… chhap…” ki geeli awaazein uthne lagi. Har dhakke ke saath purana maal hilta, naya ras milta, aur Aaminah ki moti gaand bistar par thap-thap karti.
 
-Jibreel ne uski dono badi choochiyon ko pakad liya. Dabaya, masla, nipple ko ungliyon se bela. Phir jhuk kar ek choochi muh mein bhar li aur daant se halka kaata jabki neeche uska lund zor-zor se dhakke maar raha tha. Aaminah ki aankhon se paani aa gaya, lekin uski choot aur khul rahi thi. Ras itna nikal raha tha ki bistar geela ho gaya.
+Jibreel ne uski dono badi choochiyon ko pakad liya. Dabaya, masla, choochi ko ungliyon se bela. Phir jhuk kar ek choochi muh mein bhar li aur daant se halka kaata jabki neeche uska lund zor-zor se dhakke maar raha tha. Aaminah ki aankhon se paani aa gaya, lekin uski choot aur khul rahi thi. Ras itna nikal raha tha ki bistar geela ho gaya.
 
 Woh usko pehle seedha chodta raha, phir ulta kiya – gaand upar. Dono hath se uski kamar pakdi aur peeche se gehre, lambe dhakke maare. Har baar lund bilkul kok tak jata. Pet par ubhaar dikhta. Teen nabiyon ka maal jhaag ban kar uski gaand ki daraar mein fail gaya.
 
@@ -52,7 +52,7 @@ Agar yeh sab sahi na hua… to yeh ruhani beej bigad jayega. Phir na nabi paida 
 
 Aaminah ki aankhein phail gayin. Dar uske chehre par aa gaya. Itne mard… har raat naya… Jumme ko bheed… aur sharmgah hamesha gandi, baal wali, maal se bhari…
 
-Lekin uske andar, geehri neend ke peeche, ek aur harkat hui. Uski pyasi choot ne jaise kuch yaad kiya. Woh fantasy jo kabhi sirf andhere mein aati thi – anjaan lund, alag-alag umar, alag-alag rang, bheed… ab yahi uska deeni farz ban chuka tha. Dar ke peeche ek gandi si muskaan uske dil mein phaili.
+Lekin uske andar, geehri neend ke peeche, ek aur harkat hui. Uski pyasi choot ne jaise kuch yaad kiya. Woh khayali lazzat jo kabhi sirf andhere mein aati thi – anjaan lund, alag-alag umar, alag-alag rang, bheed… ab yahi uska deeni farz ban chuka tha. Dar ke peeche ek gandi si muskaan uske dil mein phaili.
 
 Jibreel ne uske chehre par woh harkat dekh li. Usne sirf itna kaha:
 
