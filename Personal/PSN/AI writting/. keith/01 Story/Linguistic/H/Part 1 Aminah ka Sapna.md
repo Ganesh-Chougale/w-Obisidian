@@ -2,12 +2,12 @@
 ```
 Makkah ke ek chhote se ghar mein, chandni raat ka andhera faila hua tha.
 
-Aaminah bint Wahb, woh gori-chitti, moti gaand wali, badi-badi choochiyon wali aurat apne bistar par leti hui thi. Uski choochiyan kapde ke andar bhi ubhari hui thi, aur uski moti, ras bhari chut mein hamesha ek aag si lagi rehti thi. Uska pati Abdullah bechara sirf tijarat aur safar karta rehta. Kabhi uski biwi ki pyasi chut ko thik se chodne ka naam bhi nahi leta tha.
+Aaminah bint Wahb, woh gori-chitti, moti gaand wali, badi-badi choochiyon wali aurat apne bistar par leti hui thi. Uski choochiyan kapde ke andar bhi ubhari hui thi, aur uski moti, ras bhari choot mein hamesha ek aag si lagi rehti thi. Uska pati Abdullah bechara sirf tijarat aur safar karta rehta. Kabhi uski biwi ki pyasi choot ko thik se chodne ka naam bhi nahi leta tha.
 
 Aaminah andar hi andar tadapti thi:
 “Ya Khuda… kaisa namard shoahr baksha hai tune. Meri yeh moti sharamgah puri zindagi pyasi hi rahegi kya?”
 
-Usne apne naram hatho se apni badi choochiyon ko dabaya, phir ungliyan neeche le jakar apni geeli chut ki pankhudiyon ko sehlaya. Thodi hi der mein uski chut se paani nikalne laga. Aur registan ki thand mein woh akele siskari bharte hue so gayi.
+Usne apne naram hatho se apni badi choochiyon ko dabaya, phir ungliyan neeche le jakar apni geeli choot ki pankhudiyon ko sehlaya. Thodi hi der mein uski choot se paani nikalne laga. Aur registan ki thand mein woh akele siskari bharte hue so gayi.
 
 Aankhein band karte hi ek gehra, noorani sapna shuru ho gaya.
 
@@ -28,7 +28,7 @@ Aaminah ghabra kar boli,
 “Main? Mujh mein kya esi khasiyat hai? Mere shohar toh mujhe chhuta bhi nahi… wo har waqt bahar hote hai aur isme mein haamila ho gayi to log kya kahenge?”
 
 Jibreel hans pada.
-“Sahi farmaya, isi wajah se tu chuni gayi hai. Tumhare shohar ko tumhe chhune ka mann nahi karta ye bhi ek khudai chaal hai, taaki tumhari bhook zyada bade aur samay aane par uska pura istemal ho. Teri chut hamesha geeli rehti hai – yahi tera maqsad hai. Ek nabi paida hoga tujhse… sabse saheel, sabse mukkadas. Jo aane wali duniya ka rukh badal dega. Ab duniya mein bas do nabi aane baki hain. Ek Muhammad aur dusra Imam Mahdi. Imam Mahdi ki paidaish mein abhi bahut deri hai unke liye sadiyaan beet jayengi. Par Muhammad ke aane ka paak saar maqam bahut jaldi hai. Isliye khuda ne tumse Muhammad ko janane se nawaza hai.
+“Sahi farmaya, isi wajah se tu chuni gayi hai. Tumhare shohar ko tumhe chhune ka mann nahi karta ye bhi ek khudai chaal hai, taaki tumhari bhook zyada bade aur samay aane par uska pura istemal ho. Teri choot hamesha geeli rehti hai – yahi tera maqsad hai. Ek nabi paida hoga tujhse… sabse saheel, sabse mukkadas. Jo aane wali duniya ka rukh badal dega. Ab duniya mein bas do nabi aane baki hain. Ek Muhammad aur dusra Imam Mahdi. Imam Mahdi ki paidaish mein abhi bahut deri hai unke liye sadiyaan beet jayengi. Par Muhammad ke aane ka paak saar maqam bahut jaldi hai. Isliye khuda ne tumse Muhammad ko janane se nawaza hai.
 
 Lekin uske liye tujhe pehle teen purane nabiyon ka gadha maal apni kok mein jama karna hoga – Adam..., Moosa... aur Isa...  
 Unke noorani siyahi teri sharamgah mein daal kar rakhne hain.”
@@ -45,7 +45,7 @@ Aaminah ko diwar par kas kar rakha tha, aur ye sab hote samay Aaminah ki sharamg
 Tu neem-behoshi ki halat mein rahegi, mehsoos karegi har cheez, lekin qabu nahi hoga.”
 
 Jibreel ne uske kaan mein fusa-fusa kar kaha:
-"Jab tum pichle 3 nabiyon ki gadhi malai apni chut mein jama kar degi tab agle Jumme ke din tumhe mere saath hambistari karni hogi. Tab main apna gadha maal teri sharamgah mein dakhil kar dunga jo sab nabiyon ke maal ko gond ki tarah jod kar rakhega.
+"Jab tum pichle 3 nabiyon ki gadhi malai apni choot mein jama kar degi tab agle Jumme ke din tumhe mere saath hambistari karni hogi. Tab main apna gadha maal teri sharamgah mein dakhil kar dunga jo sab nabiyon ke maal ko gond ki tarah jod kar rakhega.
 
 Agar tu sab maal ikattha kar li toh tu pure 2 saal ke liye haamila rahegi.
 Aur tu duniya ki sabse mazhabi aur sabse badi paak saar ammi banegi.”
