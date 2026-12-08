@@ -3,3 +3,8 @@
 3. Re-usalbe prompt for Interactive written practice session
 4. Ether of what examinor & selctor wants from candidate, Do not trying to be intellectual rebel.
 5. A re-usalbe current affair prompt & deciding golden period to revisit it.a
+
+
+
+
+codex "C:\Users\Administrator\Documents\Ganesh Notes\Docs\Personal\PSN\Exams\Talathi\Format\output.md" "C:\Users\Administrator\Documents\Ganesh Notes\Docs\Personal\PSN\Exams\Talathi\Format\Tips & Tricks"

@@ -9,4 +9,3 @@ Value:  'Akash Patil'
 - Maximum allowed length: 10 characters
 - Actual value length: 11 characters
 - Result: Truncation error.
-

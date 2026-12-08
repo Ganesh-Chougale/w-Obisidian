@@ -25,9 +25,11 @@ SPs        :
 #### New column in old tables 
 ```yml
 1. ERP_MASTERS..VW_TRN_PO_H = EMP_CODE1
-2. HARIOM_MASTERS..VW_TRN_PO_H (Changed)
-3. HO_ENT_ERP_LIVE => MST_CUST_SUPP_ITEM = BARCODE_DATA	nvarchar(100)	Checked
-4. 
+2. HARIOM_MASTERS..VW_TRN_PO_H (Changed, see in after work)
+3. HO_ENT_ERP_LIVE..MST_CUST_SUPP_ITEM = BARCODE_DATA	nvarchar(100)	Checked
+4. HO_ENT_ERP_LIVE..TRN_ACCT_MAT_H = 
+                                        IS_PRINT	int	Checked
+                                        PACKING_STATUS_CODE	int	Checked
 ```
 ## D. Programming
 `WFC` - 
