@@ -36,7 +36,7 @@ function showErrorPopup(message) {
         }
     }
 
-    $("#ErrorPopupMessage").text(String(text ?? ""));
+    $("#ErrorPopupMessage").text(String(text || ""));
     $("#ErrorPopUp").show();
 }
 
