@@ -30,7 +30,7 @@ Jab aakhirkaar poora lund Aaminah ki choot mein sama gaya to uske pet par saaf u
 
 “Le meri pyasi beti… apne baap ka lund le…” Adam ki awaaz bhaari thi.
 
-Woh usko hawa mein hi uchhal-uchhal kar chod raha tha. Aaminah ke pair bilkul bebas latak rahe the. Uski choot ab poori tarah khul chuki thi. Har baar jab Adam usko neeche giraata to uska lund bilkul aminah ki fefdo tak tak jaata aur Aaminah ki choot se ek geeli, bhaari awaaz nikalti – “thap… chhap… thap… chhap…”
+Woh usko hawa mein hi uchhal-uchhal kar chod raha tha. Aaminah ke pair bilkul bebas latak rahe the. Uski choot ab poori tarah khul chuki thi. Har baar jab Adam usko neeche giraata to uska lund bilkul aminah ki fefdo tak tak jaata aur Aaminah ki choot se ek geeli, bhaari awaaz nikalti 
 
 Aaminah rote hue boli,  
 “Abba… meri choot phat rahi hai… lekin… aur andar… aur zor se…”

@@ -30,8 +30,9 @@ Aaminah ghabra kar boli,
 Jibreel hans pada.
 “Sahi farmaya, isi wajah se tu chuni gayi hai. Tumhare shohar ko tumhe chhune ka mann nahi karta ye bhi ek khudai chaal hai, taaki tumhari bhook zyada bade aur samay aane par uska pura istemal ho. Teri choot hamesha geeli rehti hai – yahi tera maqsad hai. Ek nabi paida hoga tujhse… sabse saheel, sabse mukkadas. Jo aane wali duniya ka rukh badal dega. Ab duniya mein bas do nabi aane baki hain. Ek Muhammad aur dusra Imam Mahdi. Imam Mahdi ki paidaish mein abhi bahut deri hai unke liye sadiyaan beet jayengi. Par Muhammad ke aane ka paak saar maqam bahut jaldi hai. Isliye khuda ne tumse Muhammad ko janane se nawaza hai.
 
-Lekin uske liye tujhe pehle teen purane nabiyon ka gadha maal apni kok mein jama karna hoga – Adam..., Moosa... aur Isa...  
-Unke noorani siyahi teri sharamgah mein daal kar rakhne hain.”
+“Lekin uske liye tujhe pehle teen purane nabiyon ka gadha maal apni kok mein jama karna hoga – Adam..., Moosa... aur Isa...
+Unke Noorani beej ko teri choot ke andar gehra daal kar rakhna hoga.
+Aur dhyan se sun — ab se tujhe apni choot bilkul nahi dhoni, na hi uske aas-paas ke baal katne ki jurrat karna. Bilkul aisi hi rakhna,  chipchipi aur baalon se bhari hui, taaki beej ki taqat bani rahe.”
 
 Aaminah ki aankhein chamak gayi. Woh ghabrate hue siskiya lete hue boli
 “Main… main itna sab kaise jhel lungi? Main... main...”

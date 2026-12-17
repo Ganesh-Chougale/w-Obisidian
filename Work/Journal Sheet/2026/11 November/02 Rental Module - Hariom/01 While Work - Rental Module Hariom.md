@@ -7,8 +7,10 @@
 ## B. Work Section
 ```yml
 Menu Path   : 
-                - Sales => Orders => Service Order => Rental Button (New Middle page) 
-                - Procurement => Purchase Order => Rental Po Order => New Button (Hari Om Middle page)
+                - Sales => Orders => Service Order => Rental Button (New Middle page, only HARIOM side) 
+                - Procurement => Purchase Order => Rental Po Order => New Button (only HARIOM side)
+                - Sales => Sales invoice => Service Invoice => Ag Rental Button (only HARIOM side)
+                - Finance => Purchase Invoice => Service Purchase Ag Po => Ag Rental Button (only SRF side)
 Menu Ids    : 
 Ticket      : 2627-000202
 Description : 
@@ -20,7 +22,7 @@ Tables     :
 ```  
 #### New Tables
 ```yml
-SPs        : 
+SPs        : HARIOM_MASTERS..SP_HARI_OM_RENTAL_ORDER_LIST
 ```
 #### New column in old tables 
 ```yml
@@ -36,12 +38,14 @@ SPs        :
 ```yml
 D to D      : 
 BO          : 
-Controller  : ServiceOrderController, RentalPoController
+Controller  : ServiceOrderController, RentalPoController, ServiceInvoiceController
 View        : 
-                - ServiceOrder (Creates = 5)    : [Index,  Approve, Edit, Delete, Details]
-                - ServiceOrder (Changes = 3)    : [ServiceRentalOrderList, CreateHoRentalServiceOrder, CreateRentalSo]
-                - RentalPo (Creates = 5)        : [Create, Approve, Edit, Delete, Details]
-                - RentalPo (Changes = 2)        : [RentalOrderList, CreateHoRentalPo]
+                - ServiceOrder (Changes = 5)    : [Index,  Approve, Edit, Delete, Details]
+                - ServiceOrder (Creates = 3)    : [ServiceRentalOrderList, CreateHoRentalServiceOrder, CreateRentalSo]
+                - RentalPo (Changes = 5)        : [Create, Approve, Edit, Delete, Details]
+                - RentalPo (Creates = 2)        : [RentalOrderList, CreateHoRentalPo]
+                - ServiceInvoice (Creates = 4)  : [CreateRentalServiceOrder, EditServInv, DeleteServInv, DetailsSerInv]
+                - ServicePurchaseAgPo (Creates = ) : [PendingRentalPurchaseInvoiceList]
 ```  
 ## E. Git
 ```yml

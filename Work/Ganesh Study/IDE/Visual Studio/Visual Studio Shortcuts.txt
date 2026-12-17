@@ -1,4 +1,5 @@
 Toggle text wrap 	: CTRL + E + W
 Snippet wrapper		: CTRL + K, CTRL + S
+Controller <->      : CTRL + M, CTRL + G
 
 F9                  : Add/Remove Breakpoint
