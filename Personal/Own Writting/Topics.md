@@ -9,7 +9,7 @@ Generation study
 ```
 1. create
 2. fail
-3. absorve
+3. abserve
 4. document
 5. refine
 6. make it frictionless / apply system

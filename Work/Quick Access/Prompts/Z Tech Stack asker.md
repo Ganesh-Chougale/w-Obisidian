@@ -23,4 +23,4 @@ My tech stack is:
 # Database
 - TSQL 2012 - SSMS - Primary database
 
-so give solution according to it, ok?
+

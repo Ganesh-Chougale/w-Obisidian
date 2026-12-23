@@ -11,10 +11,18 @@ keep in mind:
 
 3. give me entire snippet in oneshot
 4. syntax error is strictly prohibited
+5. STRICT PROPERTY & VARIABLE NAME PRESERVATION**
+- Never add, remove, or modify any prefix or postfix character in existing variable/property names.
+- Preserve underscores (_) exactly as they appear in the original snippet.
+- Do not automatically add underscores before or after property names.
+- Do not remove existing underscores either.
+- Preserve exact spelling, casing, and naming of all variables, objects, properties, and function names.
+- Only convert string concatenation into template literal interpolation `${...}`. Do not modify the underlying identifiers.
+- If the original contains `GlAcNo`, the output must contain `${GlAcNo}`, NOT `${_GlAcNo_}`.
 
 old snippet
 ```csharp
-
+// code here
 ```  
 
 & after that tell me 

@@ -1,3 +1,5 @@
+- Dynamic trasaction Database name
+- Dynamic trasaction DB name
 ```sql
 DECLARE @DB_NAME VARCHAR(100)
 

@@ -7,10 +7,11 @@
 ## B. Work Section
 ```yml
 Menu Path   : 
-                - Sales => Orders => Service Order => Rental Button (New Middle page, only HARIOM side) 
-                - Procurement => Purchase Order => Rental Po Order => New Button (only HARIOM side)
-                - Sales => Sales invoice => Service Invoice => Ag Rental Button (only HARIOM side)
-                - Finance => Purchase Invoice => Service Purchase Ag Po => Ag Rental Button (only SRF side)
+                - Sales => Orders => Service Order => Rental Button (New Middle page, HARIOM side) 
+                - Procurement => Purchase Order => Rental Po Order => New Button (HARIOM side)
+                - Sales => Sales invoice => Service Invoice => Ag Rental Button (HARIOM side)
+                - Finance => Purchase Invoice => Service Purchase Ag Po => Ag Rental Button (SRF side)
+                - Master => Material => Rental Items
 Menu Ids    : 
 Ticket      : 2627-000202
 Description : 
@@ -27,12 +28,20 @@ SPs        : HARIOM_MASTERS..SP_HARI_OM_RENTAL_ORDER_LIST
 #### New column in old tables 
 ```yml
 1. ERP_MASTERS..VW_TRN_PO_H = EMP_CODE1
-2. HARIOM_MASTERS..VW_TRN_PO_H (Changed, see in after work)
-3. HO_ENT_ERP_LIVE..MST_CUST_SUPP_ITEM = BARCODE_DATA	nvarchar(100)	Checked
-4. HO_ENT_ERP_LIVE..TRN_ACCT_MAT_H = 
+2. HO_ENT_ERP_LIVE..MST_CUST_SUPP_ITEM = BARCODE_DATA	nvarchar(100)	Checked
+3. HO_ENT_ERP_LIVE..TRN_ACCT_MAT_H = 
                                         IS_PRINT	int	Checked
                                         PACKING_STATUS_CODE	int	Checked
+4. ERP_MASTERS..MST_RENTAL_ITEM = REF_MAT_CODE	int	Checked
+5. HARIOM_MASTERS..MST_RENTAL_ITEM = REF_MAT_CODE	int	Checked
+6. SRF_ERP..TRN_PO_MAT_I = RENTAL_MAT_CODE	int	Checked
+7. HO_ENT_ERP_LIVE..TRN_PO_MAT_I = RENTAL_MAT_CODE	int	Checked
 ```
+```yml
+1. HARIOM_MASTERS..VW_TRN_PO_H (Changed, see in after work)
+
+```  
+
 ## D. Programming
 `WFC` - 
 ```yml

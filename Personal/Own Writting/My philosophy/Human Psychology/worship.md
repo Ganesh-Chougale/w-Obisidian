@@ -4,5 +4,5 @@ People may believe they're worshipping God, while their behaviour is actually go
 
 - A person visits a temple, but a significant part of their concern is whether others see them as religious.
 - Someone follows a ritual not because they understand or personally believe in it, but because their family or community expects it.
-- A person is afraid to question a religious practice—not necessarily because they fear God, but because they fear being judged, rejected, or labelled irreligious.
+- A person is afraid to question a religious practice — not necessarily because they fear God, but because they fear being judged, rejected, or labelled irreligious.
 - Someone publicly displays devotion but behaves very differently when nobody is watching.

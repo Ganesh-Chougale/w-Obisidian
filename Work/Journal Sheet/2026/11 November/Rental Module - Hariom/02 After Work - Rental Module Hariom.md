@@ -12,6 +12,15 @@ ADD
     IS_PRINT INT NULL,
     PACKING_STATUS_CODE INT NULL;
 ```   
+- New column in these 2 tables
+`HARIOM_MASTERS..MST_RENTAL_ITEM` &
+`ERP_MASTERS..MST_RENTAL_ITEM`
+```sql
+ALTER TABLE MST_RENTAL_ITEM
+ADD
+    REF_MAT_CODE INT NULL
+```
+
 - 
 ### 2. Menu Creations
 - `RENTAL ITEM`
