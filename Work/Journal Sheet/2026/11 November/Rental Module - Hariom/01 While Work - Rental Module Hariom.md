@@ -7,6 +7,7 @@
 ## B. Work Section
 ```yml
 Menu Path   : 
+                - Procurement => Purchase Order => Rental Po Order (SRF side)
                 - Sales => Orders => Service Order => Rental Button (New Middle page, HARIOM side) 
                 - Procurement => Purchase Order => Rental Po Order => New Button (HARIOM side)
                 - Sales => Sales invoice => Service Invoice => Ag Rental Button (HARIOM side)
@@ -27,20 +28,15 @@ SPs        : HARIOM_MASTERS..SP_HARI_OM_RENTAL_ORDER_LIST
 ```
 #### New column in old tables 
 ```yml
-1. ERP_MASTERS..VW_TRN_PO_H = EMP_CODE1
-2. HO_ENT_ERP_LIVE..MST_CUST_SUPP_ITEM = BARCODE_DATA	nvarchar(100)	Checked
-3. HO_ENT_ERP_LIVE..TRN_ACCT_MAT_H = 
-                                        IS_PRINT	int	Checked
-                                        PACKING_STATUS_CODE	int	Checked
-4. ERP_MASTERS..MST_RENTAL_ITEM = REF_MAT_CODE	int	Checked
-5. HARIOM_MASTERS..MST_RENTAL_ITEM = REF_MAT_CODE	int	Checked
-6. SRF_ERP..TRN_PO_MAT_I = RENTAL_MAT_CODE	int	Checked
-7. HO_ENT_ERP_LIVE..TRN_PO_MAT_I = RENTAL_MAT_CODE	int	Checked
+1. HO_ENT_ERP_LIVE..MST_CUST_SUPP_ITEM = BARCODE_DATA	nvarchar(100)	Checked
+2. HO_ENT_ERP_LIVE..TRN_ACCT_MAT_H = 
+                                        A. IS_PRINT	int	Checked
+                                        B. PACKING_STATUS_CODE	int	Checked
+3. MST_RENTAL_ITEM = REF_MAT_CODE	int	Checked (ERP_MASTERS, HARIOM_MASTERS)
+4. TRN_PO_MAT_I = RENTAL_MAT_CODE	int	Checked (SRF_ERP, HO_ENT_ERP_LIVE)
+5. TRN_MAT_I_SALE = RENTAL_MAT_CODE	int	Checked (SRF_ERP, HO_ENT_ERP_LIVE)
+6. TRN_MAT_I_PURCHASE = RENTAL_MAT_CODE	int	Checked (SRF_ERP, HO_ENT_ERP_LIVE)
 ```
-```yml
-1. HARIOM_MASTERS..VW_TRN_PO_H (Changed, see in after work)
-
-```  
 
 ## D. Programming
 `WFC` - 
@@ -60,5 +56,8 @@ View        :
 ```yml
 Push Date   : 
 ```  
-
+Rework:
+- 1. PackingDetailsIBom Popup(rental = 1) changed to MST_RENTAL_ITEMS
+- 2. After doing Sales invoice Rental module its Shifted to Service invoice
+- 3. After Done all 4 Menus, Added Service Material to MST_RENTAL_ITEM & implemented in all 5 Menus (Middle page, save, edit, delete, details and all)
 ----------------------------------------------------------------------------------------------------  

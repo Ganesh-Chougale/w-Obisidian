@@ -1,4 +1,4 @@
-# 1. `Sales => Orders => Service Order => Rental Button (New Middle page, HARIOM side)`
+## 1. `Sales => Orders => Service Order => Rental Button (New Middle page, HARIOM side)`
 ```sql
 sp_trn_no 101262790116000001
 ```   
@@ -93,12 +93,6 @@ from servMatObj in smList.DefaultIfEmpty()
 matcode = $(this).find("[id^=ServiceCode]").val();
 itemCode = $(this).find("[id^=ItemCode]").val();
 ```  
-
-```js
-if(!matcode || matcode.trim() === "") {
-    customWarning("", "Service Material", "Rental Service Material is not mapped", "#C46A69", 3000)
-    return false;
-}
 ```  
 ```js
 MatIs.push({
@@ -121,7 +115,7 @@ MatIs.push({
 List<MaterialsEntity> matList = await MaterialsService.GetMaterialFillList(dtoList.Select(x => x.MATERIAL_CODE).ToList());
 ```  
 
-# 3. `Sales => Sales invoice => Service Invoice => Ag Rental Button (HARIOM side)`
+## 3. `Sales => Sales invoice => Service Invoice => Ag Rental Button (HARIOM side)`
 ```sql
 sp_trn_no 101262790411000001
 ```   
@@ -161,3 +155,23 @@ from servMatObj in smList.DefaultIfEmpty()
 <input id='ItemCode@(cost_row_num)' type='hidden' value='@item.RentalMatCode'>
 <input id="ServiceCode@(cost_row_num)" type="hidden" value="@item.ServiceMatCode" />
 ```   
+```csharp
+<b>@itm.RentalMatName</b>
+<hr style="margin:0px;" />
+@itm.ServiceMatName
+<input id='ItemCode@(row_num)' type='hidden' value='@itm.RentalMatCode'>
+<input id="ServiceCode@(row_num)" type="hidden" value="@itm.ServiceMatCode" />
+```   
+## 4. `Finance => Purchase Invoice => Service Purchase Ag Po => Ag Rental Button (SRF side)`
+```csharp
+public int RENTAL_MAT_CODE { get; set; }
+public string RENTAL_MAT_NAME { get; set; }
+public int SERVICE_MAT_CODE { get; set; }
+
+public int RentalMatCode { get; set; }
+public string RentalMatName { get; set; }
+public int ServiceMatCode { get; set; }
+public string ServiceMatName { get; set; }
+```  
+
+## 0. `Procurement => Purchase Order => Rental Po Order (SRF side)`
