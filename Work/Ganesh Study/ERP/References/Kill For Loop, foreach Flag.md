@@ -1,6 +1,5 @@
 ```csharp
 var isMaterialMapped = true;
-var matcode;
 ```  
 ```csharp
 $('#tblMaterials >tbody >tr').each(function () {

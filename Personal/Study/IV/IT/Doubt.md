@@ -1,0 +1,1 @@
+- what is concept delegate in programming.

@@ -50,7 +50,8 @@ View        :
                 - RentalPo (Changes = 5)        : [Create, Approve, Edit, Delete, Details]
                 - RentalPo (Creates = 2)        : [RentalOrderList, CreateHoRentalPo]
                 - ServiceInvoice (Creates = 4)  : [CreateRentalServiceOrder, EditServInv, DeleteServInv, DetailsSerInv]
-                - ServicePurchaseAgPo (Creates = ) : [PendingRentalPurchaseInvoiceList]
+                - ServicePurchaseAgPo (Creates = 2) : [PendingRentalPurchaseInvoiceList, CreateAgRentalServiceInvoice]
+                - ServicePurchaseAgPo (Changes = ) : [Approve, ]
 ```  
 ## E. Git
 ```yml
