@@ -26,6 +26,8 @@
     <add key="config:CurrentTheme" value="" />
     <add key="ImagePath" value="E:\\EmployeePhoto\" />
     <add key="CompanyId" value="101" />
+    <add key="config:SystemDataBase" value="ERP_MASTERS" />
+    <add key="config:ERPDataBase" value="SRF_ERP" />
     <add key="ReportPath" value="/ZREPORT/" />
     <add key="ReportServerUrl" value="http://10.10.1.18/ReportServer" />
     <add key="ReportServerUserName" value="abhay" />

@@ -26,6 +26,8 @@
     <add key="config:CurrentTheme" value="" />
     <add key="ImagePath" value="E:\\EmployeePhoto\" />
     <add key="CompanyId" value="101" />
+    <add key="config:SystemDataBase" value="HARIOM_MASTERS" />
+    <add key="config:ERPDataBase" value="HO_ENT_ERP_LIVE" />
     <add key="ReportPath" value="/ZREPORT/" />
     <add key="ReportServerUrl" value="http://10.10.1.18/ReportServer" />
     <add key="ReportServerUserName" value="abhay" />
