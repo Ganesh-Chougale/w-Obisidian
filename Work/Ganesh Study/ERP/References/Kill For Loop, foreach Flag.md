@@ -1,5 +1,5 @@
 ```csharp
-var isMaterialMapped = true;
+var IsContinue = true;
 ```  
 ```csharp
 $('#tblMaterials >tbody >tr').each(function () {
@@ -8,14 +8,14 @@ $('#tblMaterials >tbody >tr').each(function () {
 
     if (!matcode || matcode.trim() === "") {
         customWarning("", "Service Material", "Rental Service Material is not mapped", "#C46A69", 3000);
-        isMaterialMapped = false;
+        IsContinue = false;
         return false;
     }
 })
 ```  
 ```csharp
 // After table .each()
-if (!isMaterialMapped) {
+if (!IsContinue) {
     return false;
 }
 ```  

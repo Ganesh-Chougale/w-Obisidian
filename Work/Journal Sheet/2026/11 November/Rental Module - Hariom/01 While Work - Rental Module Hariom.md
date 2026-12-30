@@ -12,7 +12,7 @@ Menu Path   :
                 - Procurement => Purchase Order => Rental Po Order => New Button (HARIOM side)
                 - Sales => Sales invoice => Service Invoice => Ag Rental Button (HARIOM side)
                 - Finance => Purchase Invoice => Service Purchase Ag Po => Ag Rental Button (SRF side)
-                - Master => Material => Rental Items
+                - Master => Material => Rental Items (Service Material)
 Menu Ids    : 
 Ticket      : 2627-000202
 Description : 
@@ -51,7 +51,7 @@ View        :
                 - RentalPo (Creates = 2)        : [RentalOrderList, CreateHoRentalPo]
                 - ServiceInvoice (Creates = 4)  : [CreateRentalServiceOrder, EditServInv, DeleteServInv, DetailsSerInv]
                 - ServicePurchaseAgPo (Creates = 2) : [PendingRentalPurchaseInvoiceList, CreateAgRentalServiceInvoice]
-                - ServicePurchaseAgPo (Changes = ) : [Approve, ]
+                - ServicePurchaseAgPo (Changes = 4) : [Approve, Edit, Delete, Details]
 ```  
 ## E. Git
 ```yml
