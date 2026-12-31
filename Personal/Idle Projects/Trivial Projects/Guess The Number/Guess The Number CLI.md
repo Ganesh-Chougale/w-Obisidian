@@ -1,6 +1,4 @@
 ```py
-# Number Guessing game
-
 # Number Guessing Game
 import random as RM
 
@@ -28,16 +26,16 @@ else:
 
             elif answer > userInput:
                 print(
-                    f"Your guess {userInput} is too low. "
+                    f"Your guess {userInput} is low. "
                     f"You have used {attempt} attempts. Try again."
                 )
 
             else:
                 print(
-                    f"Your guess {userInput} is too high. "
+                    f"Your guess {userInput} is high. "
                     f"You have used {attempt} attempts. Try again."
                 )
 
-    checkUserNum(randomNum)
+checkUserNum(randomNum)
 
 ```

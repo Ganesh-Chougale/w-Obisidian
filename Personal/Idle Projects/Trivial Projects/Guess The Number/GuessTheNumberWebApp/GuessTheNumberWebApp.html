@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <title>THE COMBINATION CRACKER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Guess the Number home">
+        <span class="brand-mark">?</span>
+        <span>CRACK<span class="brand-muted">THE COMBINATION</span></span>
+      </a>
+    </header>
+
+    <section id="setupPanel" class="panel setup-panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">ROUND SETUP</p><h2>Choose your range</h2></div>
+        <span class="step-tag">01 / SETUP</span>
+      </div>
+
+      <div class="range-inputs">
+        <label class="field">
+          <span>Starting point</span>
+          <input id="startInput" type="number" min="0" step="1" value="100" inputmode="numeric">
+        </label>
+        <div class="range-connector" aria-hidden="true">→</div>
+        <label class="field">
+          <span>Ending point</span>
+          <input id="endInput" type="number" min="0" step="1" value="999" inputmode="numeric">
+        </label>
+      </div>
+
+      <div class="options-grid">
+        <label class="toggle-option">
+          <span><strong>Range tracker</strong><small>Watch the possible range shrink</small></span>
+          <input id="trackerToggle" type="checkbox" checked><i></i>
+        </label>
+        <label class="toggle-option">
+          <span><strong>Closeness meter</strong><small>See where your guess sits on the spectrum</small></span>
+          <input id="closenessToggle" type="checkbox" checked><i></i>
+        </label>
+        <label class="toggle-option">
+          <span><strong>Limit attempts</strong><small>Set a maximum number of guesses</small></span>
+          <input id="limitToggle" type="checkbox"><i></i>
+        </label>
+      </div>
+
+      <div id="limitField" class="limit-field hidden">
+        <label class="field">
+          <span>Maximum attempts</span>
+          <input id="attemptLimitInput" type="number" min="1" step="1" value="10">
+        </label>
+      </div>
+
+      <button id="startGameButton" class="primary-button">Start game <span>↗</span></button>
+      <p class="setup-hint">Use whole numbers. The ending point must be greater than the starting point.</p>
+    </section>
+
+    <section id="gamePanel" class="panel game-panel hidden" aria-live="polite">
+      <div class="game-topline">
+        <div><p class="eyebrow">YOUR CURRENT ROUND</p><h2>Crack the code</h2></div>
+        <button id="newGameButton" class="text-button">↻ New game</button>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat"><span>START</span><strong id="startDisplay">100</strong></div>
+        <div class="stat"><span>END</span><strong id="endDisplay">999</strong></div>
+        <div class="stat"><span>RANGE</span><strong id="rangeDisplay">899</strong></div>
+        <div class="stat"><span>ATTEMPTS</span><strong id="attemptDisplay">0</strong><small id="attemptLimitDisplay"></small></div>
+      </div>
+
+      <div class="locker-area">
+        <div class="locker-heading"><span class="eyebrow">YOUR COMBINATION</span><span class="scroll-hint">Scroll each digit to change it</span></div>
+        <div id="locker" class="locker" aria-label="Number combination"></div>
+        <button id="guessButton" class="primary-button guess-button">Make a guess <span>↗</span></button>
+      </div>
+
+      <div id="feedback" class="feedback" role="status" aria-live="polite">
+        <span class="feedback-dot"></span><span id="feedbackText">The secret number is waiting. Make your first guess!</span>
+      </div>
+
+      <div id="trackerSection" class="info-section">
+        <div class="info-heading"><span>RANGE TRACKER</span><strong id="trackerWidth">—</strong></div>
+        <div class="tracker-track"><div id="trackerFill" class="tracker-fill"></div></div>
+        <div class="tracker-labels"><span id="trackerLow">—</span><span id="trackerHigh">—</span></div>
+      </div>
+
+      <div id="closenessSection" class="info-section">
+        <div class="info-heading"><span>CLOSENESS METER</span><strong id="closenessStatus">READY</strong></div>
+        <div class="spectrum-wrap">
+          <div class="spectrum"><span class="spectrum-pin" id="spectrumPin"></span></div>
+          <div class="spectrum-labels"><span>START</span><span>CENTER</span><span>END</span></div>
+        </div>
+        <p class="meter-note">The pin shows your guess's position within the original range. Feedback compares your distance from the secret number.</p>
+      </div>
+    </section>
+
+    <section id="resultPanel" class="panel result-panel hidden" aria-live="polite">
+      <div class="result-symbol" id="resultSymbol">✓</div>
+      <p class="eyebrow" id="resultEyebrow">Congratulation</p>
+      <h2 id="resultTitle">COMBINATION CRACKED!</h2>
+      <p id="resultMessage"></p>
+      <div class="result-number" id="resultNumber"></div>
+      <button id="playAgainButton" class="primary-button">Play another round <span>↗</span></button>
+    </section>
+
+    <footer>MADE FOR CURIOUS MINDS <span>•</span> TAKE ANOTHER GUESS</footer>
+  </main>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+
+  <script src="SubScripts/toaster.js"></script>
+  <script src="SubScripts/attempt-counter.js"></script>
+  <script src="SubScripts/combination-locker.js"></script>
+  <script src="SubScripts/range-tracker.js"></script>
+  <script src="SubScripts/closeness-meter.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
