@@ -1,30 +1,100 @@
-```sql
--- 1. SALE => SERVICE ORDER => RENTAL BUTTON MIDDLE PAGE
-sp_trn_no 101262790116000001;
+```csharp
+public static async Task<List<PackingDetailsIBom>> GetTrnNoWiseData(Int64 TrnNo, int AmendNo)
+{
+    try
+    {
+        ITrnPackingDetailsIBom interfaceObj = new DALTrnPackingDetailsIBom();
+        List<PackingDetailsIBom> lst = new List<PackingDetailsIBom>();
 
-SELECT * FROM TRN_ATTACHMENT WHERE TRN_NO = 101262790116000001;
-SELECT * FROM TRN_PO_H WHERE TRN_NO = 101262790116000001;
-SELECT * FROM TRN_PO_MAT_I WHERE TRN_NO = 101262790116000001;
-SELECT * FROM TRN_PO_TAX WHERE TRN_NO = 101262790116000001;
+        List<DTOTrnPackingDetailsIBom> dtoList =
+            interfaceObj.GetExisting(TrnNo, AmendNo);
 
+        if (dtoList == null || dtoList.Count == 0)
+        {
+            return lst;
+        }
 
--- 2. Procurement => RentalPo => New button (RentalOrderList)
-sp_trn_no 101262770112000001;
+        var distinctMaterialCodes = dtoList.Select(x => x.MATERIAL_CODE).Distinct().ToList();
+        var materialCodes = distinctMaterialCodes.Where(x => x.ToString().Length == 10).ToList();
+        var rentalCodes = distinctMaterialCodes.Where(x => x.ToString().Length == 8).ToList();
 
-SELECT * FROM TRN_PO_H WHERE TRN_NO = 101262770112000001;
-SELECT * FROM TRN_PO_MAT_I WHERE TRN_NO = 101262770112000001;
-SELECT * FROM TRN_PO_TAX WHERE TRN_NO = 101262770112000001;
+        Task<List<StockGroup>> stkgrpListTask = StockGroup.GetAllAsync();
 
--- 3. Sales => Sales invoice => Service Invoice => Ag Rental Button
-sp_trn_no 101262790411000001;
+        Task<List<MaterialsEntity>> matListTask = materialCodes.Count > 0
+                                                ? MaterialsService.GetMaterialFillList(materialCodes)
+                                                : Task.FromResult(new List<MaterialsEntity>());
 
-SELECT * FROM TRN_ACCT_MAT_H WHERE TRN_NO = 101262790411000001
-SELECT * FROM TRN_ACCT_MAT_I_EXCISE WHERE TRN_NO = 101262790411000001
-SELECT * FROM TRN_ACCT_MAT_I_TAX WHERE TRN_NO = 101262790411000001
-SELECT * FROM TRN_ACCT_OUT_STAND_I WHERE TRN_NO = 101262790411000001
-SELECT * FROM TRN_ACCT_POST WHERE TRN_NO = 101262790411000001
-SELECT * FROM TRN_MAT_I_SALE WHERE TRN_NO = 101262790411000001
-SELECT * FROM TRN_TAX_DETAILS WHERE TRN_NO = 101262790411000001
-SELECT * FROM TRN_ACCT_MAT_I_EXCISE WHERE REF_TRN_NO = 101262790411000001
-SELECT * FROM TRN_ACCT_OUT_STAND_I WHERE REF_TRN_NO = 101262790411000001
-```   
+        Task<List<RentalItem>> rentalItemTask = rentalCodes.Count > 0
+                                                ? RentalItem.GetAllAsync()
+                                                : Task.FromResult(new List<RentalItem>());
+
+        await Task.WhenAll(matListTask, rentalItemTask, stkgrpListTask);
+
+        List<MaterialsEntity> matList = await matListTask;
+        List<RentalItem> LstRentalItem = await rentalItemTask;
+        List<StockGroup> stkgrpList = await stkgrpListTask;
+
+        var lprMaterialCodes = materialCodes.Concat(LstRentalItem.Where(x => rentalCodes.Contains(x.ItemCode)).Select(x => x.RefMatCode)).Where(x => !string.IsNullOrEmpty(x.ToString())).Distinct().ToList();
+
+        var lprTasks = lprMaterialCodes.Select(code => LastPurchaseRate.GetLastPurchaseRate(code)).ToList();
+        List<LastPurchaseRate> lprList = (await Task.WhenAll(lprTasks)).Where(x => x != null).ToList();
+
+        lst = (
+            from obj in dtoList
+
+            join mat in matList
+            on obj.MATERIAL_CODE equals mat.MaterialCode into matJoin
+            from matObj in matJoin.DefaultIfEmpty()
+
+            join rental in LstRentalItem
+            on obj.MATERIAL_CODE equals rental.ItemCode into rentalJoin
+            from rentalObj in rentalJoin.DefaultIfEmpty()
+
+            join slg in stkgrpList
+            on (obj.MATERIAL_CODE.ToString().Length == 10
+                                        ? matObj.StockListGroup
+                                        : rentalObj.StockListGroupCode)
+            equals slg.StockGroupCcode into slgJoin
+            from slgObj in slgJoin.DefaultIfEmpty()
+
+            select new PackingDetailsIBom
+            {
+                TrnNo = obj.TRN_NO,
+                SrNo = obj.SR_NO,
+                TrnDate = obj.TRN_DATE,
+                TrnSubType = obj.TRN_SUB_TYPE,
+                AmendNo = obj.AMEND_NO,
+                BomType = obj.BOM_TYPE,
+                MaterialCode = obj.MATERIAL_CODE,
+                Rate = obj.RATE,
+                Quantity = obj.QUANTITY,
+                StatusCode = obj.STATUS_CODE,
+
+                MaterialName = (obj.MATERIAL_CODE.ToString().Length == 10)
+                                                        ? matObj.MaterialName
+                                                        : rentalObj.Material_Name,
+
+                DrawingNo = (obj.MATERIAL_CODE.ToString().Length == 10)
+                                                        ? matObj.DrawingNo
+                                                        : rentalObj.DrawingNo,
+
+                MaterialUOM = (obj.MATERIAL_CODE.ToString().Length == 10)
+                                                        ? matObj.MaterialUom
+                                                        : rentalObj.UOM,
+
+                StockListGroupCode = (obj.MATERIAL_CODE.ToString().Length == 10)
+                                                        ? matObj.StockListGroup
+                                                        : rentalObj.StockListGroupCode,
+
+                StockListGroupName = (slgObj != null) ? slgObj.LongName : null
+            }
+        ).ToList();
+
+        return lst;
+    }
+    catch (Exception ex)
+    {
+        throw ex;
+    }
+}
+```  

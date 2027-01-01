@@ -13,6 +13,7 @@ Menu Path   :
                 - Sales => Sales invoice => Service Invoice => Ag Rental Button (HARIOM side)
                 - Finance => Purchase Invoice => Service Purchase Ag Po => Ag Rental Button (SRF side)
                 - Master => Material => Rental Items (Service Material)
+                - 
 Menu Ids    : 
 Ticket      : 2627-000202
 Description : 
@@ -61,4 +62,5 @@ Rework:
 - 1. PackingDetailsIBom Popup(rental = 1) changed to MST_RENTAL_ITEMS
 - 2. After doing Sales invoice Rental module its Shifted to Service invoice
 - 3. After Done all 4 Menus, Added Service Material to MST_RENTAL_ITEM & implemented in all 5 Menus (Middle page, save, edit, delete, details and all)
+- 4. Packing Details Rental Materials module added
 ----------------------------------------------------------------------------------------------------  

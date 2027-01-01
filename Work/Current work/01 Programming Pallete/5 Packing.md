@@ -60,7 +60,7 @@ if (OrderType == 0) {
 ```js
 <td style="text-align: center;">
     <b>${bomTypeText}</b>
-    <input type="hidden" class ="bomType" value="${data.Rate}" />
+    <input type="hidden" class ="bomType" value="${OrderType}" />
 </td>
 ```  
 
@@ -143,3 +143,27 @@ if (OrderType == 0) {
 ```  
 
 ## 2. Edit Page
+```csharp
+                List<PackingDetailsIBom> IBomList = (dtoObj.MATERIAL_CODE.ToString().Length > 8)
+                                                ? await PackingDetailsIBom.GetTrnNoWiseData(TrnNo, AmendNo)
+                                                : await PackingDetailsIBom.GetTrnNoWiseRentalData(TrnNo, AmendNo);
+```  
+
+```csharp
+<th style="width: 7%; text-align: center;">Cost/Piece (₹)</th>
+<th style="width: 7%; text-align: center;">Action</th>
+```  
+```csharp
+<td style="text-align: center;">
+    <button type="button" class="btn btn-danger btn-xs" onclick="DeleteRow(this)">
+        <i class="fa fa-trash"></i>
+    </button>
+</td>
+```  
+```csharp
+function DeleteRow(button) {
+    $(button).closest("tr").remove();
+    refreshSrNo();
+    calculateTotalPackingCost();
+}
+```  

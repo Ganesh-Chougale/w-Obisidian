@@ -33,6 +33,7 @@ Push Date   :
 ```yml
 Description : Production Plan Menu
 Flow        : Production => Production Plan => New Menu (Packing Details)
+              Production => Production Plan => New Menu (Packing Details Amend)
 Menus       : Packing Details, Packing Details Amend
 WFC         : 28
 Ticket      : 2627-000136
