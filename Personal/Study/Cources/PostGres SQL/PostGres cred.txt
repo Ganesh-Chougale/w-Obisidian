@@ -1,3 +1,6 @@
 PostGres SQL 18
 password :  aa
 PORT     :  5432
+
+https://supabase.com/dashboard/project/kdqlqqujcmyjlsjlvsic
+supabase: Ganesh@4sb1999

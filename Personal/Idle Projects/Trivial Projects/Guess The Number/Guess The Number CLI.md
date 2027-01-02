@@ -19,23 +19,22 @@ else:
 
             if answer == userInput:
                 print(
-                    f"Congratulations! Your guess {userInput} "
-                    f"is correct. You took {attempt} attempts."
+                    f"Congratulations! Your guess |{userInput}| "
+                    f"is correct. You took |{attempt}| attempts."
                 )
                 return
 
             elif answer > userInput:
                 print(
-                    f"Your guess {userInput} is low. "
-                    f"You have used {attempt} attempts. Try again."
+                    f"Your guess |{userInput}| is low. "
+                    f"You have used |{attempt}| attempts. Try again."
                 )
 
             else:
                 print(
-                    f"Your guess {userInput} is high. "
-                    f"You have used {attempt} attempts. Try again."
+                    f"Your guess |{userInput}| is high. "
+                    f"You have used |{attempt}| attempts. Try again."
                 )
 
 checkUserNum(randomNum)
-
 ```

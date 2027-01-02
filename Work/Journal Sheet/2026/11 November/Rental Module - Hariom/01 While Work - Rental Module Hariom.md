@@ -13,7 +13,8 @@ Menu Path   :
                 - Sales => Sales invoice => Service Invoice => Ag Rental Button (HARIOM side)
                 - Finance => Purchase Invoice => Service Purchase Ag Po => Ag Rental Button (SRF side)
                 - Master => Material => Rental Items (Service Material)
-                - 
+                - Production => Procution Plan => Packing Details (SRF side)
+                - Production => Procution Plan => Packing Details Amend (SRF side)
 Menu Ids    : 
 Ticket      : 2627-000202
 Description : 
@@ -53,6 +54,8 @@ View        :
                 - ServiceInvoice (Creates = 4)  : [CreateRentalServiceOrder, EditServInv, DeleteServInv, DetailsSerInv]
                 - ServicePurchaseAgPo (Creates = 2) : [PendingRentalPurchaseInvoiceList, CreateAgRentalServiceInvoice]
                 - ServicePurchaseAgPo (Changes = 4) : [Approve, Edit, Delete, Details]
+                - PackingDetails (Changes = 5) : [Index,  Create , Edit, Delete, Details]
+                - PackingDetailsAmend (Changes = 4) : [Index,  Create , Delete, Details]
 ```  
 ## E. Git
 ```yml
@@ -62,5 +65,5 @@ Rework:
 - 1. PackingDetailsIBom Popup(rental = 1) changed to MST_RENTAL_ITEMS
 - 2. After doing Sales invoice Rental module its Shifted to Service invoice
 - 3. After Done all 4 Menus, Added Service Material to MST_RENTAL_ITEM & implemented in all 5 Menus (Middle page, save, edit, delete, details and all)
-- 4. Packing Details Rental Materials module added
+- 4. PackingDetails & PackingDetailsAmend Rental Materials module added
 ----------------------------------------------------------------------------------------------------  

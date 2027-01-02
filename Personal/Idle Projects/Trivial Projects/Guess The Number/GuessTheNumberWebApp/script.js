@@ -111,9 +111,9 @@
     }
 
     if (guess < secretNumber) {
-      setFeedback("Too low — the secret number is higher. Try again!", "low");
+      setFeedback("Low — the secret number is higher. Try again!", "low");
     } else {
-      setFeedback("Too high — the secret number is lower. Try again!", "high");
+      setFeedback("High — the secret number is lower. Try again!", "high");
     }
     $("guessButton").animate(
       [{ transform: "translateY(0)" }, { transform: "translateY(-2px)" }, { transform: "translateY(0)" }],
